@@ -18,5 +18,12 @@ int main()
     int result = a * 100000 + b;//计算最终结果
     printf("%d",result);//输出最终结果
 //11
+
+
+
+
+
+
+
     return 0;
 }
